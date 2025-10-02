@@ -1,0 +1,23 @@
+{
+  "testSuites": {
+    "testList": {
+      "description": "DevBG Main Page Visual inspection",
+      "environments": [
+        {
+          "name": "DevBG",
+          "url": "https://dev.bg",
+          "viewport": { "width": 1920, "height": 1080 },
+          "waitConditions": {
+            "selectors": ["main#primary"],
+            "networkIdle": true,
+            "timeout": 10000
+          },
+          "snapshotConfig": {
+            "name": "devbg-snapshot.png",
+            "threshold": 0.2
+          }
+        }
+      ]
+    }
+  }
+}
